@@ -1,0 +1,98 @@
+{
+  "info": {
+    "name": "CampusFlow API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:8000/api"
+    }
+  ],
+  "item": [
+    {
+      "name": "Create Student",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Ananya Sharma\",\n  \"roll_number\": \"CSE24A001\",\n  \"email\": \"ananya@example.com\",\n  \"department\": \"CSE\",\n  \"year\": 2\n}"
+        },
+        "url": {
+          "raw": "{{base}}/students/",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Students",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base}}/students/",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create Assignment",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"DBMS Mini Project\",\n  \"subject\": \"DBMS\",\n  \"deadline\": \"2026-12-20\",\n  \"priority\": \"High\",\n  \"status\": \"Pending\"\n}"
+        },
+        "url": {
+          "raw": "{{base}}/assignments/",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "assignments",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Assignments",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base}}/assignments/",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "assignments",
+            ""
+          ]
+        }
+      }
+    }
+  ]
+}
