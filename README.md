@@ -65,3 +65,11 @@ Database: SQLite
 
 ### If the browser says "localhost refused to connect"
 Use `START_ALL_WINDOWS.bat` and keep both server windows open. The launcher waits for Vite before opening the browser. If it still fails, the frontend terminal will show the exact Node/Vite error.
+
+## 🛠️ Technologies Used
+
+- **Frontend:** React.js, Vite, JavaScript, CSS
+- **Backend:** Python, Django, Django REST Framework
+- **Database:** PostgreSQL (Supabase)
+- **Deployment:** Vercel (Frontend), Render (Backend)
+- **Version Control:** Git and GitHub
