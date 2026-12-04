@@ -2,6 +2,10 @@
 
 CampusFlow is a working college staff workspace for managing classes, students, attendance, assignments, student-wise submissions, timetables and an academic calendar.
 
+## 🌐 Live Demo
+
+[Open CampusFlow Website](https://student-management-system-bydl5l3w8-netra-86d4.vercel.app/)
+
 ## What is included
 
 - **Staff sign-in** with a demo email/password gate.
